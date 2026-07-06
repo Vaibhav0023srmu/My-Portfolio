@@ -1,0 +1,21 @@
+.main-container > .content.active,
+#contacts .tab-content.active {
+    animation: portfolioFadeIn 0.5s ease-out forwards;
+}
+
+.input-group input, 
+.input-group textarea {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+@keyframes portfolioFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
